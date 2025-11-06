@@ -1,0 +1,25 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="6dp">
+
+    <ImageView
+        android:id="@+id/imgStory"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:background="@drawable/story_circle"
+        android:padding="3dp"
+        android:scaleType="centerCrop" />
+
+    <TextView
+        android:id="@+id/txtStoryName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@android:color/black"
+        android:text="username"
+        android:textSize="12sp"
+        android:layout_marginTop="4dp"
+        android:gravity="center"/>
+</LinearLayout>
